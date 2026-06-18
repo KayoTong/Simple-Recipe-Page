@@ -1,0 +1,196 @@
+@font-face {
+  font-family: 'MyCustomFont'; /* Give your font a nickname */
+  src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf'); 
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img{
+   max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.indentation{
+    padding-top: 20px;
+    padding-left: 40px;
+    
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+p:first-of-type{
+    margin-bottom: 20px;
+}
+
+.purple-box{
+    background-color: #FFF7FC;
+    max-width: 90%;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.purple-box h2{
+    margin-left: 0;
+    color: hsl(332, 51%, 32%);
+}
+
+.purple-box ul{
+    margin-left: 0;
+    padding-left: 16px;
+    line-height: 1.5;
+    color: hsl(30, 10%, 34%);
+    font-weight: 400;
+    
+}
+
+.purple-box li{
+    padding-left: 10px;
+    
+}
+
+.purple-box li::marker{
+    color: hsl(332, 51%, 32%);
+    font-size: 0.75rem;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.ingredients h2, .instructions h2, .nutrition h2{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+.ingredients ul, .instructions ol{
+    padding-left: 16px;
+    color: hsl(30, 10%, 34%);
+}
+
+.ingredients li, .instructions li{
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+
+.ingredients li::marker{
+   color:hsl(14, 45%, 36%); 
+   font-size: 0.75rem;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid hsl(30, 18%, 87%); /* Makes the line thin and light */
+  width: 88%;                    /* Trims the right side (adjust % as needed) */
+  margin-left: 0;
+  margin-top: 20px;              /* Adds spacing above the line */
+  margin-bottom: 20px;           /* Adds spacing below the line */
+}
+
+.instructions li::marker{
+    list-style: "1";
+    color:hsl(14, 45%, 36%); 
+    font-weight: bold;
+}
+
+.nutrition-table th {
+  font-weight: normal;
+  text-align: left;
+}
+
+.calories, .carbs, .protein, .fat{
+    font-weight: bold;
+    color: hsl(14, 45%, 36%); 
+}
+
+.nutrition-table{
+    border-collapse: collapse;
+    width: 80%;
+}
+
+.nutrition-table th,
+.nutrition-table td {
+  width: 50%;           /* Gives the labels and numbers equal width */
+  padding: 12px 32px;   /* Creates vertical breathing room and side padding */
+}
+
+.nutrition-table tr {
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+/* Removes the divider line from the very last row */
+.nutrition-table tr:last-child {
+  border-bottom: none;
+}
+
+@media (min-width: 1440px){
+
+    body {
+    background-color: hsl(30, 54%, 90%); /* Eggshell background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px; /* Ensures the card never touches the window edges */
+    box-sizing: border-box;
+  }
+  .recipe-card{
+    background-color: hsl(0,0%, 100%);
+    max-width: 736px;           /* Maintains a portrait aspect ratio relative to height */
+    width: 100%;
+    padding: 40px;
+    border-radius: 24px;
+  }
+    img{
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-top: 20px;
+        object-fit: cover;
+        border-radius: 12px;
+        flex-shrink: 0;
+
+    }
+    h1{
+        font-size: 2.5rem;
+    }
+    .indentation{
+    margin-top: 24px;
+    margin-left: 0;    /* Resets mobile spacing to align with the image */
+    padding-left: 0;
+    }
+    p:first-of-type{
+        font-size: 1.2rem;
+    }
+
+    .purple-box{
+        max-width: 98%;
+    }
+    .recipe-card p:first-of-type {
+        font-family: 'Outfit', sans-serif; /* Changes font to match the design */
+        font-size: 16px;
+        line-height: 1.5;
+        color: hsl(30, 8%, 45%);
+        max-width: 665px;
+    }
+
+    .nutrition-table{
+    border-collapse: collapse;
+    width: 100%;
+    }
+    hr{
+        width: 100%;
+    }
+
+}
